@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Content Replacer by WP Ongoing 1.0\n"
+"POT-Creation-Date: 2025-11-11 14:00+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+
+#: wp-ongoing-content-replacer.php:25
+msgid "(no title)"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:44
+msgid "Last Replacement Log"
+msgstr "Último registro de reemplazo"
+
+#: wp-ongoing-content-replacer.php:47
+msgid "Date"
+msgstr "Fecha"
+
+#: wp-ongoing-content-replacer.php:48
+msgid "Post / Page"
+msgstr "Entrada / Página"
+
+#: wp-ongoing-content-replacer.php:49
+msgid "Old Value"
+msgstr "Valor Antiguo"
+
+#: wp-ongoing-content-replacer.php:50
+msgid "New Value"
+msgstr "Nuevo valor"
+
+#: wp-ongoing-content-replacer.php:51
+msgid "Action"
+msgstr "Acción"
+
+#: wp-ongoing-content-replacer.php:61
+msgid ""
+"Are you sure you want to revert ALL logged replacements? This cannot be "
+"undone."
+msgstr ""
+"¿Está seguro de que desea revertir TODAS las sustituciones registradas? "
+"Esta acción no se puede deshacer."
+
+#: wp-ongoing-content-replacer.php:95
+msgid "Content Replacer"
+msgstr "Reemplazador de contenido"
+
+#: wp-ongoing-content-replacer.php:99
+msgid "Add New"
+msgstr "Añadir nuevo"
+
+#: wp-ongoing-content-replacer.php:100
+msgid ""
+"Find and replace text across posts, pages, and custom fields with full "
+"logging and one-click revert."
+msgstr ""
+"Busque y reemplace texto en publicaciones, páginas y campos "
+"personalizados con registro completo y reversión con un solo clic."
+
+#: wp-ongoing-content-replacer.php:141
+msgid "Yes"
+msgstr "Si"
+
+#: wp-ongoing-content-replacer.php:141
+msgid "No"
+msgstr "No"
+
+#: wp-ongoing-content-replacer.php:173
+msgid "Save and Apply"
+msgstr "Guardar y Aplicar"
+
+#: wp-ongoing-content-replacer.php:221
+msgid "Delete this replacement? This cannot be undone."
+msgstr "¿Eliminar este reemplazo? Esta acción es irreversible."
+
+#: wp-ongoing-content-replacer.php:306
+msgid "Security check failed (delete)."
+msgstr "Falló la comprobación de seguridad (eliminar)."
+
+#: wp-ongoing-content-replacer.php:307
+msgid "Insufficient permissions"
+msgstr "Permisos insuficientes"
+
+#: wp-ongoing-content-replacer.php:320
+msgid "Security check failed (revert all)."
+msgstr "Falló la comprobación de seguridad (revertir todo)."

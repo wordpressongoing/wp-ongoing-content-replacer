@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Content Replacer by WP Ongoing 1.0\n"
+"POT-Creation-Date: 2025-11-11 14:00+0000\n"
+"Language: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: wp-ongoing-content-replacer.php:25
+msgid "(no title)"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:44
+msgid "Last Replacement Log"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:47
+msgid "Date"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:48
+msgid "Post / Page"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:49
+msgid "Old Value"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:50
+msgid "New Value"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:51
+msgid "Action"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:61
+msgid "Are you sure you want to revert ALL logged replacements? This cannot be undone."
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:95
+msgid "Content Replacer"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:99
+msgid "Add New"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:100
+msgid "Find and replace text across posts, pages, and custom fields with full logging and one-click revert."
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:141
+msgid "Yes"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:141
+msgid "No"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:173
+msgid "Save and Apply"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:221
+msgid "Delete this replacement? This cannot be undone."
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:306
+msgid "Security check failed (delete)."
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:307
+msgid "Insufficient permissions"
+msgstr ""
+
+#: wp-ongoing-content-replacer.php:320
+msgid "Security check failed (revert all)."
+msgstr ""
